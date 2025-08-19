@@ -9,7 +9,9 @@ class Category extends StatelessWidget{
   Widget build(BuildContext context) {
     // TODO: implement build
     return Scaffold(
-      body: Container(),
+      body: Center(
+        child: Text('Category Screen'),
+      ),
     );
   }
 

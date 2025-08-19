@@ -3,6 +3,7 @@ import 'package:task_10_two/home_screen.dart';
 import 'package:task_10_two/sign_up_screen.dart';
 
 import 'HomeScreenTwo.dart';
+import 'navigation_screen.dart';
 
 class LoginScreen extends StatefulWidget {
   @override
@@ -89,7 +90,7 @@ class _LoginScreenState extends State<LoginScreen> {
                       if(formKey.currentState!.validate()){
                         Navigator.push(
                           context,
-                          MaterialPageRoute(builder: (context) => HomeScreen()),
+                          MaterialPageRoute(builder: (context) => Navigation()),
                         );
                       }
                     },
